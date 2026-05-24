@@ -1,0 +1,2 @@
+Coloque nesta pasta os prints da execução na Azure, Docker rodando, Swagger e exclusão da VM.
+O PDF final pode usar esses prints como evidência.

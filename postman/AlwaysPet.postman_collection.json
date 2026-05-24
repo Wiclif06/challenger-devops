@@ -1,0 +1,69 @@
+{
+  "info": {
+    "name": "AlwaysPet API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    }
+  ],
+  "item": [
+    {
+      "name": "Listar pets",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/pets"
+      }
+    },
+    {
+      "name": "Buscar pet por ID",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/pets/1"
+      }
+    },
+    {
+      "name": "Criar pet",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Luna\",\n  \"especie\": \"Cachorro\",\n  \"raca\": \"Border Collie\",\n  \"tutor\": \"Felipe Leal\",\n  \"nascimento\": \"2022-03-15\",\n  \"statusClinico\": \"Vacinação em acompanhamento\"\n}"
+        },
+        "url": "{{baseUrl}}/api/pets"
+      }
+    },
+    {
+      "name": "Atualizar pet",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Luna\",\n  \"especie\": \"Cachorro\",\n  \"raca\": \"Border Collie\",\n  \"tutor\": \"Felipe Leal\",\n  \"nascimento\": \"2022-03-15\",\n  \"statusClinico\": \"Check-up anual agendado\"\n}"
+        },
+        "url": "{{baseUrl}}/api/pets/1"
+      }
+    },
+    {
+      "name": "Remover pet",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/pets/1"
+      }
+    }
+  ]
+}
